@@ -4,7 +4,7 @@
 
 Haz clic sobre un objeto y recórtalo de la imagen, usando el modelo **Segment Anything (ViT-Base)** de Meta AI.
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Maxiloxito/Sam---vit---base-IA/blob/main/IA2.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Maxiloxito/Segmentacion-Imagenes-SAM/blob/main/IA2.ipynb)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Gradio](https://img.shields.io/badge/Gradio-F97316?logo=gradio&logoColor=white)
